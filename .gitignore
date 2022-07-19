@@ -14,7 +14,6 @@
 *.userprefs
 
 # VS Code folder:
-**/.vscode/
 
 # Mono auto generated files
 mono_crash.*
@@ -360,3 +359,4 @@ NuGet.config
 **/.trydotnet-builderror
 
 .ipynb_checkpoints/
+config.bat
